@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artur RE/MAX | Especialista Nid & Andromeda Alphaville</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="description" content="Artur RE/MAX: Especialista nos lançamentos Nid e Andromeda em Alphaville.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ARTUR<span>RE/MAX</span></div>
+        <div class="status-badge">● Online agora</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="subtitle">Estrategista de Investimentos</span>
+            <h1>Andromeda & Nid:<br>O novo padrão Alphaville.</h1>
+            <p>Acesso exclusivo a unidades selecionadas e condições de pré-lançamento para investidores RE/MAX.</p>
+            <a href="#contato" class="btn-primary">Solicitar Consultoria</a>
+        </div>
+    </section>
+
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-text" data-aos="fade-right">
+                <h2>Quem é Artur?</h2>
+                <p>Muito mais que um corretor, sou um <strong>captador estratégico</strong> da rede RE/MAX. Minha missão é filtrar as melhores oportunidades no <strong>Nid</strong> e <strong>Andromeda</strong>, garantindo exclusividade e rentabilidade para meus clientes.</p>
+                <div class="stats">
+                    <div class="stat-item"><strong>+100</strong> <p>Famílias</p></div>
+                    <div class="stat-item"><strong>RE/MAX</strong> <p>Global</p></div>
+                </div>
+            </div>
+            <div class="about-image" data-aos="fade-left">
+                <img src="imagem.jpeg" alt="Artur RE/MAX" class="foto-perfil">
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="grid-3">
+            <div class="card" data-aos="zoom-in">
+                <i class="uil uil-clock"></i>
+                <h3>Atendimento</h3>
+                <p>Segunda a Sexta: 08h - 20h<br>Sábados: 09h - 16h</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="uil uil-analysis"></i>
+                <h3>Investimentos</h3>
+                <p>Análise técnica de m² e potencial de revenda nos principais lançamentos.</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="uil uil-key-skeleton"></i>
+                <h3>Off-Market</h3>
+                <p>Unidades reservadas que não estão disponíveis em portais imobiliários.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="contact-box" data-aos="flip-up">
+            <h2>Falar com Artur</h2>
+            <p>Deixe seus dados para receber o book oficial do Nid e Andromeda.</p>
+            <form id="formLead">
+                <input type="text" id="name" placeholder="Seu Nome" required>
+                <input type="tel" id="phone" placeholder="Seu WhatsApp" required>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Artur RE/MAX Alphaville. Consultoria Imobiliária de Alto Padrão.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        document.getElementById('formLead').onsubmit = function(e) {
+            e.preventDefault();
+            const nome = document.getElementById('name').value;
+            
+            // COLOQUE SEU NÚMERO ABAIXO (Apenas números)
+            const seuWhatsapp = "55119XXXXXXXX"; 
+            
+            const texto = window.encodeURIComponent(`Olá Artur, sou o ${nome}. Vim pelo seu site e quero saber mais sobre o Nid e Andromeda.`);
+            const link = `https://api.whatsapp.com/send?phone=${seuWhatsapp}&text=${texto}`;
+            
+            window.open(link, '_blank');
+        };
+    </script>
+</body>
+</html>
